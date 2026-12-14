@@ -23,8 +23,6 @@ Actividad **"Aplicando control de acceso a bases de datos"** - PRY2205, caso DBM
 3. Conectado como **PRY2205_USER2**: Caso 2.
 4. Conectado como **PRY2205_USER1**: Caso 3.
 
-> En Oracle XE reemplazar el tablespace `DATA` por `USERS`.
-
 ## Herramientas
 
 - Oracle Database (Cloud 19c / XE 21c)
